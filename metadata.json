@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Amar Lottery",
+  "description": "A mobile-friendly lottery application for generating lucky numbers and managing digital draws on your smartphone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
